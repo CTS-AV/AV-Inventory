@@ -379,3 +379,19 @@ In the GitHub version, saves made without signal go into an **outbox** on the ph
 - **Tests:** `tests/` holds automated checks that load `index.html` in jsdom and click through the app. Run them with `cd tests && npm install && npm test`, or `node run.js wk res` to run only some. All data in the tests is made up, and nothing in them talks to GitHub.
 - **What's public:** this repo holds only the app code, icons, this README and the tests. All inventory data, photos, the team list, the admin password hash and the access token live in the private data repo, or only on each phone.
 
+
+
+## Cable ramps and covers
+Event Supplies › Safety has two kinds: **Cable Ramp** (hard, drive-over) and **Cable Cover (Velcro floor)** (fabric strip). Search "cord cover", "velcro cover", "floor cover" or "cable mat" to jump to the cover.
+
+## Consumables
+Tape, disposable batteries, markers and erasers, cable ties and Velcro, cleaning supplies and labels get their own **Consumables** type. Log each as a one-time count with a unit (each, rolls, packs, boxes, bags, bottles). No serial, no AV tag, one photo, condition optional. Consumables don't count toward tagging progress. Rechargeable batteries stay under Rechargeable Battery.
+
+## Storage Media
+USB flash drives, external SSDs/hard drives and SD/microSD cards go under Computers & Control › **Storage Media**. Flash drives and SD cards default to "Too small" so identical ones can be logged once with a count. Search "thumb drive", "flash drive", "SSD", "SD card" or "memory".
+
+## What's missing (other half)
+Ticking **Missing its other half** shows a **What's missing?** dropdown, pre-filled from the item's type (a clicker suggests USB receiver, a Solstice pod suggests Button / dongle, a mic receiver suggests Transmitter), or Other… with a text box. Pairing now also matches loose halves by what each one is missing, with the same make ranked first. Pairing clears the field.
+
+## Whiteboard Camera
+Camera has a **Whiteboard Camera** kind for wall-mounted board cameras such as the Logitech Scribe. Search "whiteboard", "Scribe" or "Kapture".
